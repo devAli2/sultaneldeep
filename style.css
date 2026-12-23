@@ -1,0 +1,285 @@
+/* تنسيق موحّد لصفحات مسلسل سلطان الديب — GitHub Pages */
+:root {
+  color-scheme: dark;
+  --bg: #0f0e12;
+  --card: #1a1a21;
+  --card-2: #23232d;
+  --gold: #d9b45b;
+  --gold-light: #f1d58a;
+  --text: #f4efe2;
+  --muted: #a7a29a;
+  --line: rgba(217, 180, 91, 0.22);
+  --radius: 18px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(1100px 500px at 50% -10%, rgba(217, 180, 91, 0.16), transparent 60%),
+    var(--bg);
+  color: var(--text);
+  font: 16px/1.85 "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+}
+
+a {
+  color: var(--gold-light);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.wrap {
+  width: min(900px, calc(100% - 32px));
+  margin: 0 auto;
+}
+
+header.hero {
+  padding: 46px 0 26px;
+  text-align: center;
+}
+
+.hero-icon {
+  width: 92px;
+  height: 92px;
+  border-radius: 24px;
+  object-fit: cover;
+  border: 2px solid var(--line);
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.45), 0 0 34px rgba(217, 180, 91, 0.18);
+}
+
+.hero h1 {
+  margin: 16px 0 6px;
+  font-size: clamp(26px, 5vw, 38px);
+  color: var(--gold-light);
+  line-height: 1.35;
+}
+
+.hero p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 15px;
+}
+
+main {
+  padding: 8px 0 46px;
+}
+
+.card {
+  background: linear-gradient(180deg, var(--card), #15151b);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: clamp(20px, 4vw, 34px);
+  box-shadow: 0 16px 44px rgba(0, 0, 0, 0.3);
+}
+
+.card + .card {
+  margin-top: 16px;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+  margin: 0 0 18px;
+  padding: 12px 16px;
+  border-radius: 12px;
+  background: rgba(217, 180, 91, 0.08);
+  border: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.meta strong {
+  color: var(--gold-light);
+  font-weight: 700;
+}
+
+.note {
+  margin: 14px 0 20px;
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: rgba(217, 180, 91, 0.1);
+  border-right: 4px solid var(--gold);
+  color: var(--text);
+}
+
+h2 {
+  margin: 30px 0 8px;
+  color: var(--gold);
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+h2:first-of-type {
+  margin-top: 20px;
+}
+
+p {
+  margin: 8px 0 14px;
+  color: var(--text);
+}
+
+ul {
+  margin: 8px 0 16px;
+  padding: 0 22px 0 0;
+}
+
+li {
+  margin: 7px 0;
+}
+
+li::marker {
+  color: var(--gold);
+}
+
+.btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 22px;
+  border-radius: 14px;
+  font-weight: 700;
+  font-size: 15px;
+  border: 1px solid var(--line);
+  transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+.btn:hover {
+  text-decoration: none;
+  transform: translateY(-1px);
+  opacity: 0.94;
+}
+
+.btn-gold {
+  background: linear-gradient(180deg, var(--gold-light), var(--gold));
+  color: #1a1408;
+  border-color: transparent;
+}
+
+.btn-outline {
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--gold-light);
+}
+
+.links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+  margin-top: 18px;
+}
+
+.link-card {
+  display: block;
+  padding: 20px;
+  border-radius: 16px;
+  background: var(--card-2);
+  border: 1px solid var(--line);
+  color: var(--text);
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+
+.link-card:hover {
+  text-decoration: none;
+  transform: translateY(-2px);
+  border-color: rgba(217, 180, 91, 0.55);
+}
+
+.link-card .icon {
+  font-size: 26px;
+  line-height: 1;
+  margin-bottom: 10px;
+}
+
+.link-card strong {
+  display: block;
+  color: var(--gold-light);
+  font-size: 17px;
+  margin-bottom: 4px;
+}
+
+.link-card span {
+  color: var(--muted);
+  font-size: 13.5px;
+}
+
+.contact-box {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 18px;
+  border-radius: 16px;
+  background: var(--card-2);
+  border: 1px solid var(--line);
+}
+
+.contact-box .email {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--gold-light);
+  direction: ltr;
+  unicode-bidi: embed;
+  overflow-wrap: anywhere;
+}
+
+footer {
+  padding: 0 0 36px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 13.5px;
+}
+
+footer nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  margin-bottom: 10px;
+}
+
+.back {
+  display: inline-block;
+  margin-bottom: 14px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+@media (max-width: 520px) {
+  .wrap {
+    width: calc(100% - 22px);
+  }
+
+  .hero {
+    padding-top: 30px;
+  }
+
+  .hero-icon {
+    width: 78px;
+    height: 78px;
+  }
+
+  .btn {
+    width: 100%;
+  }
+}
